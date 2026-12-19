@@ -1,0 +1,53 @@
+:root { --accent:#d8634b; --accent-dark:#ba4933; --ink:#20313c; --paper:#fff; --bg:#f6f7f8; --line:#dfe3e7; --muted:#62737e; --radius:14px; }
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.7}
+a{color:#1762a2;text-decoration:none} a:hover{text-decoration:underline} button,input,select,textarea{font:inherit}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border-bottom:1px solid var(--line);padding:10px max(18px,calc((100% - 1400px)/2));min-height:64px}
+.logo{font-size:1.24rem;font-weight:800;color:var(--accent-dark);white-space:nowrap}.site-header nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 17px;font-size:.93rem}
+.site-header nav a{color:var(--ink)}.inline-form{margin:0}.nav-button{border:0;background:none;color:#555;cursor:pointer;padding:0}
+main{margin:26px auto}.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 4px 18px #00000006}
+.narrow{max-width:760px;margin:24px auto}.auth{max-width:440px;margin:8vh auto;text-align:left}
+h1{font-size:1.5rem;margin:0 0 16px}h2{font-size:1.15rem;margin:25px 0 12px}
+label{display:block;margin:14px 0;font-weight:650;font-size:.96rem}input:not([type=checkbox]):not([type=hidden]),select,textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid #bac6ce;border-radius:9px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid #e89b87;outline-offset:1px}
+button{cursor:pointer;border-radius:9px;padding:10px 16px}button:disabled{opacity:.55;cursor:wait}.primary{background:var(--accent);border:1px solid var(--accent-dark);color:#fff;font-weight:700}.primary:hover{background:var(--accent-dark)}
+.secondary{background:#fff;border:1px solid #b7c4ca;color:#263b48}.secondary:hover{background:#f0f4f5}.text-button{background:none;border:0;color:#b03535;padding-left:0;text-decoration:underline}
+.muted{color:var(--muted)}.small{font-size:.84rem}.error{background:#fff0ef;color:#ac3535;padding:12px;border-radius:9px}.success{background:#eff8f2;color:#27724a;padding:12px;border-radius:9px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two-col>label{margin:10px 0}.map-layout{max-width:1440px;display:grid;grid-template-columns:360px minmax(0,1fr);gap:14px;margin:14px auto;padding:0 12px;height:calc(100vh - 96px);min-height:600px}
+.map-controls{padding:20px;overflow:auto;margin:0}.map-controls h1{font-size:1.25rem}.map-controls h2{margin:16px 0 8px}.map-controls label{margin:9px 0}.main-map{border-radius:var(--radius);border:1px solid var(--line);width:100%;height:100%;z-index:1}
+.result-list{display:grid;gap:9px}.result-card{display:grid;gap:3px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}.result-card strong{color:var(--ink)}.result-card:hover{border-color:var(--accent)}
+.kizuki-marker{background:none;border:0}.kizuki-marker span{display:grid;place-items:center;color:#fff;border:2px solid #fff;box-shadow:0 2px 6px #0005;border-radius:50% 50% 50% 0;transform:rotate(-45deg);font-size:15px;width:34px;height:34px;line-height:1}
+.popup-content{max-width:220px}.popup-content strong{font-size:1.01rem}.popup-content p{margin:8px 0}.popup-image{max-height:115px;width:100%;object-fit:cover;border-radius:8px}
+.post-map{height:340px;border:1px solid var(--line);border-radius:10px;z-index:0}.detail-image{max-width:100%;max-height:460px;object-fit:contain;border-radius:9px}.body-text{white-space:normal;overflow-wrap:anywhere}.reaction-row{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:12px;margin:20px 0}.stat-row>div{text-align:center;padding:14px 4px;border-right:1px solid var(--line)}.stat-row>div:last-child{border:0}.stat-row strong{display:block;font-size:1.6rem}.stat-row span{font-size:.82rem;color:var(--muted)}
+.tabs{display:flex;gap:14px;border-bottom:1px solid var(--line);margin:22px 0 12px}.tabs a{color:#3e5260;padding:8px 12px}.tabs .active{border-bottom:3px solid var(--accent);font-weight:700}.post-row{display:grid;gap:3px;padding:12px 0;border-bottom:1px solid var(--line)}.post-row strong{color:var(--ink)}
+details{border:1px solid var(--line);padding:14px;border-radius:10px}summary{cursor:pointer;font-weight:700}.check{display:flex;align-items:center;gap:9px}.check input{height:18px;width:18px}
+.notification{border-bottom:1px solid var(--line);padding:15px 8px;display:grid;gap:4px}.notification.unread{background:#fff6f3}.notification small{color:var(--muted)}.block-row,.admin-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.admin-row small{display:block;color:var(--muted)}.admin-row form{display:flex;gap:7px;align-items:center}.admin-row select{margin:0;min-width:110px}
+@media(max-width:900px){.map-layout{grid-template-columns:1fr;height:auto}.map-controls{order:2;overflow:visible}.main-map{order:1;height:55vh;min-height:330px}.site-header{align-items:flex-start;flex-wrap:wrap}.site-header nav{width:100%;gap:7px 12px}}
+@media(max-width:600px){.site-header{padding:9px 12px}.site-header nav{font-size:.86rem}.panel{padding:17px;border-radius:10px}.narrow,.auth{margin:14px 9px}.map-layout{padding:0 8px;gap:8px}.two-col{grid-template-columns:1fr}.stat-row strong{font-size:1.3rem}.admin-row{align-items:flex-start;flex-direction:column}}
+/* 拡張版: ピクトグラム、アバター、管理画面 */
+.kizuki-marker{background:transparent;border:0}
+.marker-bubble{display:grid;place-items:center;position:relative;width:48px;height:48px;border-radius:17px 17px 17px 5px;transform:rotate(-45deg);border:3px solid white;box-shadow:0 3px 10px #102a3f66;color:#fff}
+.marker-bubble .issue-icon{width:27px;height:27px;transform:rotate(45deg)}
+.issue-icon{display:inline-block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.severity-low{--sev:#148357}.severity-medium{--sev:#bd7400}.severity-high{--sev:#b5363b}
+.marker-bubble,.type-tile{background:var(--sev,#657b83)}
+.marker-bubble.status-resolved{background:#536b78;outline:2px solid #c2d5dd}
+.marker-bubble.status-in_progress{outline:2px dashed #384d59;outline-offset:2px}
+.marker-check,.marker-working{position:absolute;display:grid;place-items:center;transform:rotate(45deg);border-radius:50%;background:#eef7ed;color:#145f3d;border:1px solid #14613d;right:-9px;top:-10px;min-width:21px;height:21px;font-weight:800;font-size:15px;line-height:1}
+.marker-working{background:#fff;color:#384d59;font-size:11px}
+.type-tile{height:44px;width:44px;border-radius:13px;display:grid;place-items:center;color:white;flex-shrink:0}
+.type-tile .issue-icon{width:28px;height:28px}
+.type-tile.status-resolved{background:#536b78;border:2px solid #c2d5dd}
+.type-tile.status-in_progress{outline:2px dashed #536b78;outline-offset:2px}
+.result-heading{display:flex;align-items:center;gap:10px}
+.result-heading strong{flex:1}.detail-heading{display:flex;align-items:center;gap:16px;margin:12px 0 20px}.detail-heading .type-tile{width:64px;height:64px}.detail-heading .issue-icon{width:42px;height:42px}
+.map-legend{display:flex;gap:10px;flex-wrap:wrap;align-items:center;border:1px solid var(--line);border-radius:10px;background:#fafcfd;padding:8px;font-size:.82rem}
+.map-legend span{display:flex;gap:5px;align-items:center}.severity-dot{height:13px;width:13px;display:inline-block;border-radius:4px}.severity-dot.high{background:#b5363b}.severity-dot.medium{background:#bd7400}.severity-dot.low{background:#148357}
+.profile-head,.author-inline{display:flex;align-items:center;gap:12px}.profile-head h2{margin:0}.avatar{width:76px;height:76px;border-radius:50%;object-fit:cover;border:2px solid #eef0f1}.avatar.placeholder{display:grid;place-items:center;background:#eef0f1;font-size:32px}.small-avatar{width:30px;height:30px}
+.comment{border-bottom:1px solid var(--line);padding:12px 0}.comment p{margin:6px 0;overflow-wrap:anywhere}.comment .author-inline{gap:9px}
+.admin-actions{display:flex;flex-direction:column;gap:6px}.admin-actions form{display:flex;gap:6px;align-items:center}
+@media(max-width:600px){.detail-heading{align-items:flex-start}.admin-actions{width:100%}.map-legend{gap:6px}}
+/* 既存の円形マーカー規則より優先し、ピクトグラム用の菱形マーカーにする */
+.kizuki-marker .marker-bubble{width:48px;height:48px;transform:rotate(-45deg);border:3px solid #fff;border-radius:17px 17px 17px 5px;font-size:inherit;line-height:normal;color:#fff}
+.kizuki-marker .marker-check,.kizuki-marker .marker-working{width:21px;height:21px;transform:rotate(45deg);border-radius:50%;font-size:14px;color:#145f3d}
+.kizuki-marker .marker-working{font-size:10px;color:#384d59}

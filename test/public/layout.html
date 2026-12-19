@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>キヅキマップ</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="header-action settings-action" href="/settings.php" aria-label="設定">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 7h10M18 7h2M4 17h2M10 17h10" />
+        <circle cx="16" cy="7" r="2" />
+        <circle cx="8" cy="17" r="2" />
+      </svg>
+    </a>
+
+    <a class="site-title" href="/index.php">
+      <img class="site-logo" src="assets/images/logo.png" alt="">
+      <span>キヅキマップ</span>
+    </a>
+
+    <a class="header-action" href="/notifications.php" aria-label="通知">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M18 9a6 6 0 0 0-12 0c0 7-2 7-2 9h16c0-2-2-2-2-9Z" />
+        <path d="M10 21h4" />
+      </svg>
+      <!-- 未読通知数を表示する場合に使用 -->
+      <!-- <span class="notification-badge">2</span> -->
+    </a>
+  </header>
+
+  <div class="app-layout">
+    <nav class="sidebar" aria-label="メインメニュー">
+      <a class="nav-link is-current" href="/index.php" aria-current="page">
+        <span class="nav-icon" aria-hidden="true">▦</span>
+        <span>地図</span>
+      </a>
+      <a class="nav-link" href="/post.php">
+        <span class="nav-icon" aria-hidden="true">＋</span>
+        <span>投稿</span>
+      </a>
+      <a class="nav-link" href="/profile.php">
+  <svg class="nav-icon person-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="8" r="3" />
+    <path d="M5.5 20c.6-4.2 2.8-6.3 6.5-6.3s5.9 2.1 6.5 6.3" />
+  </svg>
+  <span>マイページ</span>
+</a>
+    </nav>
+
+    <main class="main-content">
+      <h1 class="page-title">地図</h1>
+
+      <!-- 各画面の内容をここに配置 -->
+      <section class="content-card">
+        <p>ここに画面の内容が入ります。</p>
+      </section>
+    </main>
+  </div>
+
+  <nav class="mobile-nav" aria-label="メインメニュー">
+    <a class="mobile-nav-link is-current" href="/index.php" aria-current="page">
+      <span class="mobile-nav-icon" aria-hidden="true">▦</span>
+      <span>地図</span>
+    </a>
+    <a class="mobile-nav-link" href="/post.php">
+      <span class="mobile-nav-icon" aria-hidden="true">＋</span>
+      <span>投稿</span>
+    </a>
+    <a class="mobile-nav-link" href="/profile.php">
+  <svg class="mobile-nav-icon person-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="8" r="3" />
+    <path d="M5.5 20c.6-4.2 2.8-6.3 6.5-6.3s5.9 2.1 6.5 6.3" />
+  </svg>
+  <span>マイページ</span>
+</a>
+  </nav>
+</body>
+
+</html>

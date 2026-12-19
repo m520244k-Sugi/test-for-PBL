@@ -1,0 +1,13 @@
+<?php
+// このファイルを config.php にコピーして設定する（Gitへコミットしない）
+return [
+    'db_host' => '127.0.0.1',
+    'db_port' => '3306',
+    'db_name' => 'kizuki_map',
+    'db_user' => 'kizuki_user',
+    'db_password' => 'CHANGE_ME',
+    // 開発: log (storage/reset-links.logに保存) / 本番: mail (mail()が必要)
+    'reset_delivery' => 'log',
+    'base_url' => 'http://127.0.0.1:8000', // 実際にブラウザで開くURL（末尾の/なし）
+    'mail_from' => 'no-reply@example.test',
+];
