@@ -12,11 +12,11 @@ function render_header(string $pageTitle, bool $includeMap = false): void {
     }
     echo '</head><body>';
     echo '<header class="site-header">';
-    echo '<a class="header-action settings-action" href="/settings.php" aria-label="設定">';
+    echo '<a class="header-action settings-action" href="settings.php" aria-label="設定">';
     echo '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>';
     echo '</a>';
-    echo '<a class="site-title" href="/index.php"><img class="site-logo" src="../assets/images/logo.png" alt=""><span>キヅキマップ</span></a>';
-    echo '<a class="header-action" href="/notifications.php" aria-label="通知">';
+    echo '<a class="site-title" href="index.php"><img class="site-logo" src="../assets/images/logo.png" alt=""><span>キヅキマップ</span></a>';
+    echo '<a class="header-action" href="notifications.php" aria-label="通知">';
     echo '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-2 7-2 9h16c0-2-2-2-2-9Z"/><path d="M10 21h4"/></svg>';
     echo '</a>';
     echo '</header>';
@@ -24,9 +24,9 @@ function render_header(string $pageTitle, bool $includeMap = false): void {
 
 function main_nav_items(): array {
     return [
-        ['page' => 'map', 'href' => '/index.php', 'label' => '地図', 'icon' => '▦'],
-        ['page' => 'post', 'href' => '/post.php', 'label' => '投稿', 'icon' => '＋'],
-        ['page' => 'profile', 'href' => '/profile.php', 'label' => 'マイページ', 'icon' => null],
+        ['page' => 'map', 'href' => 'index.php', 'label' => '地図', 'icon' => '▦'],
+        ['page' => 'post', 'href' => 'post.php', 'label' => '投稿', 'icon' => '＋'],
+        ['page' => 'profile', 'href' => 'profile.php', 'label' => 'マイページ', 'icon' => null],
     ];
 }
 
