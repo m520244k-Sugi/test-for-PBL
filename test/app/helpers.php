@@ -3,10 +3,13 @@ function h(?string $value): string {
     return htmlspecialchars($value ?? '', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
-function render_header(string $pageTitle, bool $includeMap = false): void {
+function render_header(string $pageTitle, bool $includeMap = false, ?string $pageStylesheet = null): void {
     echo '<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">';
     echo '<title>'.h($pageTitle).' | キヅキマップ</title>';
     echo '<link rel="stylesheet" href="../assets/style.css">';
+    if ($pageStylesheet !== null) {
+        echo '<link rel="stylesheet" href="../assets/'.h($pageStylesheet).'">';
+    }
     if ($includeMap) {
         echo '<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">';
     }
