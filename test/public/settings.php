@@ -10,7 +10,7 @@ render_app_layout_start('');
 
   <section class="content-card settings-section" aria-labelledby="notification-settings-title">
     <div class="settings-section-heading">
-      <span class="settings-section-icon" aria-hidden="true">♧</span>
+      <span class="settings-section-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-2 7-2 9h16c0-2-2-2-2-9Z"/><path d="M10 21h4"/></svg></span>
       <div>
         <h2 id="notification-settings-title">通知</h2>
         <p>アプリ内で受け取る通知を設定できます。</p>
