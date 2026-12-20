@@ -51,4 +51,4 @@ details{border:1px solid var(--line);padding:14px;border-radius:10px}summary{cur
 .kizuki-marker .marker-bubble{width:48px;height:48px;transform:rotate(-45deg);border:3px solid #fff;border-radius:17px 17px 17px 5px;font-size:inherit;line-height:normal;color:#fff}
 .kizuki-marker .marker-check,.kizuki-marker .marker-working{width:21px;height:21px;transform:rotate(45deg);border-radius:50%;font-size:14px;color:#145f3d}
 .kizuki-marker .marker-working{font-size:10px;color:#384d59}
-.post-safety-note{text-align:center}
+.post-safety-note{text-align:center;margin-bottom:2em}
