@@ -7,7 +7,7 @@ render_app_layout_start('post');
   <h1 class="page-title">地域の気づきを投稿</h1>
 
   <section class="content-card">
-    <p class="form-help">
+    <p class="form-help post-safety-note">
       個人が特定できる顔・氏名・住所などは投稿しないでください。
       緊急時は110番・119番など適切な窓口に連絡してください。
     </p>
