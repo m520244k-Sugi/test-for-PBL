@@ -182,3 +182,18 @@
     align-items: flex-start;
   }
 }
+
+
+.profile-post-link {
+  display: block;
+  color: inherit;
+}
+
+.profile-post-link:hover .profile-post-heading h3 {
+  text-decoration: underline;
+}
+
+.profile-post-link:focus-visible {
+  outline: 3px solid #555;
+  outline-offset: 3px;
+}
