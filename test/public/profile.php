@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/../app/helpers.php';
 
-render_header('マイページ');
+render_header('マイページ', false, 'profile.css');
 render_app_layout_start('profile');
 ?>
   <h1 class="page-title">マイページ</h1>
