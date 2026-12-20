@@ -147,7 +147,9 @@
   color: var(--color-muted);
 }
 
-.post-map {
+
+@media (max-width: 700px) {
+  .post-map {
     min-height: 260px;
   }
 }
