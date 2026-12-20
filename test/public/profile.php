@@ -18,9 +18,9 @@ render_app_layout_start('profile');
       </div>
 
       <div class="profile-stats" aria-label="活動状況">
-        <div class="profile-stat"><strong>12</strong><span>投稿</span></div>
+        <div class="profile-stat"><strong>2</strong><span>投稿</span></div>
         <div class="profile-stat"><strong>28</strong><span>ありがとう</span></div>
-        <div class="profile-stat"><strong>3</strong><span>解決に貢献</span></div>
+        <div class="profile-stat"><strong>2</strong><span>解決に貢献</span></div>
       </div>
     </section>
 
@@ -50,7 +50,7 @@ render_app_layout_start('profile');
     <section class="content-card profile-posts-card" aria-labelledby="profile-posts-title">
       <h2 id="profile-posts-title" class="profile-section-title">投稿一覧</h2>
       <nav class="profile-tabs" aria-label="投稿の種類">
-        <a class="is-current" href="?tab=posts" aria-current="page">投稿した</a>
+        <a class="is-current" href="?tab=posts" aria-current="page">投稿済み</a>
         <a href="?tab=likes">いいね</a>
         <a href="?tab=saves">保存</a>
       </nav>
