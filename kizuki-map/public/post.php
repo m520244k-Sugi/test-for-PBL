@@ -39,7 +39,7 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
     }
 }
 render_header('気づきを投稿',true); ?>
-<main class="narrow panel"><h1>地域の気づきを投稿</h1><p class="muted">個人が特定できる顔・氏名・住所などは投稿しないでください。緊急時は110番・119番など適切な窓口に連絡してください。</p>
+<main class="narrow panel"><h1>地域の気づきを投稿</h1><p class="muted post-safety-note">個人が特定できる顔・氏名・住所などは投稿しないでください。緊急時は110番・119番など適切な窓口に連絡してください。</p>
 <?php if ($error): ?><p class="error"><?=h($error)?></p><?php endif; ?>
 <form method="post" enctype="multipart/form-data"><?=csrf_field()?>
 <label>タイトル<input name="title" maxlength="120" required value="<?=h((string)($_POST['title']??''))?>" placeholder="例：歩道のタイルが破損"></label>
