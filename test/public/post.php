@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/../app/helpers.php';
 
-render_header('投稿画面プレビュー');
+render_header('投稿画面プレビュー', false, 'post.css');
 render_app_layout_start('post');
 ?>
   <h1 class="page-title">地域の気づきを投稿</h1>
