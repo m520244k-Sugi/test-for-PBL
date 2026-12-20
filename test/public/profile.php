@@ -56,21 +56,25 @@ render_app_layout_start('profile');
       </nav>
 
       <div class="profile-post-list">
-        <article class="profile-post">
-          <div class="profile-post-heading">
-            <h3>歩道のタイルが破損</h3>
-            <span class="profile-status">対応中</span>
-          </div>
-          <p class="profile-post-meta">歩道・タイル破損 ・ 松山市 ・ 2026年12月18日</p>
-        </article>
+        <a class="profile-post-link" href="detail.php?id=1">
+          <article class="profile-post">
+            <div class="profile-post-heading">
+              <h3>歩道のタイルが破損</h3>
+              <span class="profile-status">対応中</span>
+            </div>
+            <p class="profile-post-meta">歩道・タイル破損 ・ 松山市 ・ 2026年12月18日</p>
+          </article>
+        </a>
 
-        <article class="profile-post">
-          <div class="profile-post-heading">
-            <h3>公園の照明が点灯していない</h3>
-            <span class="profile-status is-resolved">対応済</span>
-          </div>
-          <p class="profile-post-meta">街灯・設備故障 ・ 松山市 ・ 2026年12月12日</p>
-        </article>
+        <a class="profile-post-link" href="detail.php?id=2">
+          <article class="profile-post">
+            <div class="profile-post-heading">
+              <h3>公園の照明が点灯していない</h3>
+              <span class="profile-status is-resolved">対応済</span>
+            </div>
+            <p class="profile-post-meta">街灯・設備故障 ・ 松山市 ・ 2026年12月12日</p>
+          </article>
+        </a>
       </div>
     </section>
   </div>
