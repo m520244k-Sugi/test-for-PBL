@@ -6,7 +6,7 @@ function h(?string $value): string {
 function render_header(string $pageTitle, bool $includeMap = false): void {
     echo '<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">';
     echo '<title>'.h($pageTitle).' | キヅキマップ</title>';
-    echo '<link rel="stylesheet" href="/assets/style.css">';
+    echo '<link rel="stylesheet" href="../assets/style.css">';
     if ($includeMap) {
         echo '<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">';
     }
@@ -15,7 +15,7 @@ function render_header(string $pageTitle, bool $includeMap = false): void {
     echo '<a class="header-action settings-action" href="/settings.php" aria-label="設定">';
     echo '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>';
     echo '</a>';
-    echo '<a class="site-title" href="/index.php"><img class="site-logo" src="/assets/images/logo.png" alt=""><span>キヅキマップ</span></a>';
+    echo '<a class="site-title" href="/index.php"><img class="site-logo" src="../assets/images/logo.png" alt=""><span>キヅキマップ</span></a>';
     echo '<a class="header-action" href="/notifications.php" aria-label="通知">';
     echo '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-2 7-2 9h16c0-2-2-2-2-9Z"/><path d="M10 21h4"/></svg>';
     echo '</a>';
@@ -62,4 +62,24 @@ function render_mobile_nav(string $currentPage): void {
     echo '<nav class="mobile-nav" aria-label="メインメニュー">';
     render_main_nav_links($currentPage, true);
     echo '</nav>';
+}
+
+function render_app_layout_start(string $currentPage): void {
+    echo '<div class="app-layout">';
+    render_sidebar_nav($currentPage);
+    echo '<main class="main-content">';
+}
+
+function render_app_layout_end(): void {
+    echo '</main></div>';
+}
+
+function render_footer(bool $includeMap = false, ?string $pageScript = null): void {
+    if ($includeMap) {
+        echo '<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>';
+    }
+    if ($pageScript !== null) {
+        echo '<script src="'.h($pageScript).'" defer></script>';
+    }
+    echo '</body></html>';
 }
